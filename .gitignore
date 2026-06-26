@@ -1,0 +1,19 @@
+# local notes (plan, scratch)
+_local
+
+# dependencies
+node_modules
+
+# build output (built in CI for releases)
+main.js
+*.js.map
+
+# obsidian plugin local data
+data.json
+
+# editors
+.vscode
+*.iml
+
+# os
+.DS_Store

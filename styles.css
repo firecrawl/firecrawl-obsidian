@@ -1,0 +1,5 @@
+/* Firecrawl plugin styles. Prefer Obsidian CSS variables for consistency. */
+
+.firecrawl-prompt-input {
+  width: 100%;
+}

@@ -42,7 +42,15 @@ npm run build    # typecheck + production build
 
 ## Release
 
-Bump the version with `npm version <patch|minor|major>` (updates `manifest.json` and `versions.json`), then push the tag. The GitHub Action builds and attaches `main.js`, `manifest.json`, and `styles.css` to the release.
+Releases are cut manually from local in three steps:
+
+```bash
+npm version patch       # bumps package.json, manifest.json, versions.json + tags
+git push --follow-tags
+npm run release         # builds and publishes the GitHub release via the gh CLI
+```
+
+See [RELEASING.md](RELEASING.md) for details (and a web-UI alternative).
 
 ## License
 

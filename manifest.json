@@ -3,7 +3,7 @@
   "name": "Firecrawl",
   "version": "0.1.0",
   "minAppVersion": "1.4.0",
-  "description": "Scrape, search, and extract web content into your vault as clean markdown with Firecrawl.",
+  "description": "Scrape and search the web into your vault as clean Markdown with Firecrawl.",
   "author": "Firecrawl",
   "authorUrl": "https://www.firecrawl.dev",
   "isDesktopOnly": false

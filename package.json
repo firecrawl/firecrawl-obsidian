@@ -1,7 +1,7 @@
 {
   "name": "obsidian-firecrawl",
   "version": "0.1.0",
-  "description": "Scrape, search, and extract web content into your vault as clean markdown with Firecrawl.",
+  "description": "Scrape and search the web into your vault as clean Markdown with Firecrawl.",
   "main": "main.js",
   "scripts": {
     "dev": "node esbuild.config.mjs",

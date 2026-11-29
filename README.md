@@ -1,6 +1,6 @@
 # Firecrawl for Obsidian
 
-Scrape, search, and extract web content into your Obsidian vault as clean markdown, powered by [Firecrawl](https://www.firecrawl.dev).
+Scrape and search the web into your Obsidian vault as clean Markdown, powered by [Firecrawl](https://www.firecrawl.dev).
 
 ## Features
 
